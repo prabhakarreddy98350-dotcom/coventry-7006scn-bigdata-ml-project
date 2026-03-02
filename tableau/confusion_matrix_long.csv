@@ -1,0 +1,13 @@
+model,metric,value
+LogisticRegression,TN,142477.0
+LogisticRegression,FP,362.0
+LogisticRegression,FN,6602.0
+LogisticRegression,TP,11837.0
+LinearSVC,TN,141224.0
+LinearSVC,FP,1615.0
+LinearSVC,FN,4966.0
+LinearSVC,TP,13473.0
+NaiveBayes,TN,105772.0
+NaiveBayes,FP,37067.0
+NaiveBayes,FN,7409.0
+NaiveBayes,TP,11030.0
